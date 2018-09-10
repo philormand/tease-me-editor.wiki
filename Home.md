@@ -1,4 +1,4 @@
-[Video](..\Video)  
+[Video](Video)  
 [WYSIWYG](..\WYSIWYG)  
 [Image](..\Image)  
 [MenusTools](..\MenusTools)  
