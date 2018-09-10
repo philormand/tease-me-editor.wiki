@@ -10,6 +10,8 @@ Go into the **File New** menu and input the name of your tease.
 This should create a new xml file and directory to store pictures etc.
 The xml should contain a basic one page tease
 
+Copy the pictures you want to use into the media directory and select the **Tools Refresh Media** menu option to load thumbnails into the editor
+
 You should now be able to edit the new tease in the editor
 
 **If you do not create a tease xml the editor will still work but there is no where to save the changes**
